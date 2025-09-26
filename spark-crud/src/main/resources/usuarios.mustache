@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Usuários</title></head>
+<body>
+  <h1>Usuários</h1>
+  <a href="/usuarios/new">Novo Usuário</a>
+  <ul>
+    {{#usuarios}}
+      <li>
+        {{nome}} ({{email}})
+        <a href="/usuarios/{{id}}/edit">Editar</a>
+        <form action="/usuarios/{{id}}/delete" method="post" style="display:inline">
+          <button type="submit">Deletar</button>
+        </form>
+      </li>
+    {{/usuarios}}
+  </ul>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{#usuario}}Editar{{/usuario}}{{^usuario}}Novo{{/usuario}} Usuário</title></head>
+<body>
+  <h1>{{#usuario}}Editar{{/usuario}}{{^usuario}}Novo{{/usuario}} Usuário</h1>
+  <form action="{{#usuario}}/usuarios/{{usuario.id}}{{/usuario}}{{^usuario}}/usuarios{{/usuario}}" method="post">
+    <label>Nome: <input name="nome" value="{{usuario.nome}}"></label><br>
+    <label>Email: <input name="email" value="{{usuario.email}}"></label><br>
+    <button type="submit">{{#usuario}}Atualizar{{/usuario}}{{^usuario}}Criar{{/usuario}}</button>
+  </form>
+</body>
+</html>
